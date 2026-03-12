@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(225deg, #01030c, #1a237e, #3949ab, #5260e0);
+    background-size: 400% 400%;
+    animation: cascata 12s ease infinite;
+    padding: 70px 0px;
+    font-family: sans-serif;
+
+}
+
+@keyframes cascata {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+table {
+    height: 98vh;
+    width: 100%;
+    position: relative;
+    top: 460px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+tr {
+    border: 1px solid;
+    margin: none;
+
+}
+
+.border {
+
+    border: 0; 
+    border-radius: 15px;
+}
+
+
+#nao_metais {
+    background-color: #88d8a3;
+}
+
+#gases_nobres {
+    background-color: #90a4ae;
+}
+
+#metais_alcalino_terrosos {
+    background-color: #ff9800;
+}
+
+#semimetais {
+    background-color: #66bb6a;
+}
+
+#halogênio {
+    background-color: #4dd0e1;
+}
+
+#outros_metais {
+    background-color: #64b5f6;
+}
+
+#metais_de_transicao {
+    background-color: #f48fb1;
+}
+
+#actinidios {
+    background-color: #ba68c8;
+}
+
+#metais_alcalinos {
+    background-color: #ffcd3c;
+}
+
+#lantanídeos {
+    background-color: #9575cd;
+}
+
+td {
+    text-align: center;
+    position: relative;
+    transition: 0.2s;
+    height: 8.2vh;
+    width:  100%;
+    min-width: 10ch;
+}
+
+td.border:hover {
+    transform: scale(1.2);
+    z-index: 10;
+    cursor: pointer;
+    outline: 3px solid black;
+}
+
+div {
+    position: relative;
+    top: 0px;
+    right: 28px;
+}
+
+
+
+
+.universo {
+    position: sticky;
+    max-width: 1700px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 96px 96px 80px 80px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 1);
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+}
+
+header {
+    background-color: #34495e;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.espaco {
+    font-size: 1.2rem;
+}
+
+#card {
+    position: fixed;
+    top: 20px;
+    left: 2ch;
+    transform: scale(0);
+    text-align: center;
+    max-width: 25%;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+    z-index: 30;
+    
+}
+
+#card.ativo {
+    transform: scale(1);
+    z-index: 30;
+
+}
+
+.elemento.ativo {
+    transform: scale(1.1);
+    z-index: 20;
+    outline: 3px solid black;
+}
+
+.destacado {
+    outline: 2px solid black;
+}
+
+#card.naometais{
+background-color:#88d8a3;
+}
+
+#card.gasesnobres{
+background-color:#90a4ae;
+}
+
+#card.metaisalcalinos{
+background-color:#ffcd3c;
+}
+
+#card.metaisalcalinoterrosos{
+background-color:#ff9800;
+}
+
+#card.semimetais{
+background-color:#66bb6a;
+}
+
+#card.halogênio{
+background-color:#4dd0e1;
+}
+
+#card.outrosmetais{
+background-color:#64b5f6;
+}
+
+#card.metaisdetransicao{
+background-color:#f48fb1;
+}
+
+#card.actinidios{
+background-color:#ba68c8;
+}
+
+#card.lantanídeos{
+background-color:#9575cd;
+}
+
